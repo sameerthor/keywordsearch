@@ -1,179 +1,200 @@
-    body {
-      background-color: #f9fafb;
-      color: #333;
-    }
-    /* hero */
-    
-    .hero-section {
-      padding: 40px 0;
+    .hero {
+      padding: 80px 0;
       background: #fff;
-      padding-top: 8rem;
-
-    }
-
-    .hero-section h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      color: #222;
-      line-height: 1.2;
-    }
-    .hero-section .btnBox{
-      gap: 10px;
-      margin-bottom: 1.5rem;
-    }
-     .hero-section .btnBox .btn{
-      display: inline-flex;
-      align-items: center;
-    }
-    .hero-section p {
-      font-size: 1.1rem;
-      color: #555;
-      font-weight: 500;
-      line-height: 1.4;
-    }
-    .hero-section .heroTxt{
-      gap: 20px;
-    }
-     .hero-section .heroTxt .highlight-box{
-      display: inline-flex;
-      justify-content: center;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    
-    .hero-section .badge {
-      background: linear-gradient(135deg, #00b894, #00cec9);
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: #fff;
-      display: inline-block;
-      padding: .5rem;
-      border-radius: 1.7rem;
-    }
-
-    .hero-section .btn-primary {
-      background: #00b894;
-      border: none;
-      border-radius: 30px;
-      padding: 12px 28px;
-      font-size: 1rem;
-      font-weight: 500;
-    }
-
-    .hero-section .btn-primary:hover {
-      background: #00997f;
-    }
-
-    .hero-section .btn-outline-success {
-      border-radius: 30px;
-      padding: 12px 28px;
-      font-size: 1rem;
-      font-weight: 500;
-      border-width: 2px;
-    }
-
-    .hero-section .highlight-box h5 {
-      font-weight: 700;
-      color: #222;
-    }
-
-
-    .heroImg img{
-      object-fit: contain;
-    }
-    .hero-section .highlight-box small {
-      color: #666;
-      font-weight: 500;
-      font-size: .8rem;
-    }
-
-    .hero-section img {
-      max-width: 100%;
-     
-     
-    }
-    .promo-section {
-      padding: 30px 20px;
-    }
-    .promo-section h2 {
-      text-align: center;
-      margin-bottom: 20px;
-      font-weight: 600;
-      font-size: 2rem;
-    }
-    .card {
-      border: none;
-      border-radius: 20px;
-      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      padding: 20px 10px;
-      min-height: 100%;
-
-    }
-    .card:hover {
-      transform: translateY(-10px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    }
-    .card img {
-      border-top-left-radius: 20px;
-      border-top-right-radius: 20px;
-      margin: auto;
-      display: block;
-      object-fit: contain;
-      margin-bottom: .5rem;
-    }
-    .card-body {
-      text-align: center;
-    }
-    .btn-primary {
-      background-color: #00bfa5;
-      border: none;
-      border-radius: 25px;
-      padding: 10px 20px;
-    }
-    .btn-primary:hover {
-      background-color: #00997f;
-    }
-    .card-title{
-      font-weight: 600;
-      font-size: 1.2rem;
-      margin-bottom: .5rem;
-    }
-    .card-text{
-      font-weight: 500;
-      margin-bottom: .5rem;
-      font-size: .9rem;
-    }
-    .card .btn-primary{
-      font-weight: 500;
-      font-size: .9rem;
-      letter-spacing: .5px;
-    }
-
-  @media(max-width:600px){
-    .hero-section {
-      padding-bottom: 0;
       padding-top: 6rem;
     }
-    .hero-section h1{
-      font-size: 1.6rem;
-      margin-bottom: .5rem;
+
+    .hero .badge {
+          background-color: #e77a4a30;
+    color: var(--secondary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 50px;
     }
-    .hero-section p{
-      font-size: 1rem;
-    }
-    .hero-section img{
-      height: 210px;
-    }
-    .promo-section{
-      padding: 20px 0;
-    }
-    .promo-section h2{
-      font-size: 1.4rem;
-      margin-bottom: .5rem;
-    }
-    .card-title {
-      font-size: 1rem;
-    }
+    /* Define the rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
   }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the animation to the image */
+.hero-img {
+  animation: rotate 20s linear infinite;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+  width: 400px;
+  margin: auto;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.hero-img:hover {
+  animation-play-state: paused;
+}
+
+    .hero h1 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      color: #555;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .hero .btn-primary {
+      background-color: #00c389;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-size: 1rem;
+      margin-right: 15px;
+    }
+
+    .hero .btn-outline-primary {
+      border: 2px solid #00c389;
+      color: #00c389;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-size: 1rem;
+    }
+
+    .hero .stats {
+      margin-top: 40px;
+    }
+
+    .hero .stats div {
+      margin-right: 40px;
+    }
+
+    .hero .stats h4 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .hero .stats p {
+      margin: 0;
+      color: #777;
+      font-size: 0.95rem;
+    }
+
+    .hero-img {
+      max-width: 100%;
+    }
+    .hero .heroBtnSet{
+      display: flex;
+      gap: 20px;
+    }
+     .heroBtnSet .btn{
+      border-radius: 1.7rem;
+      min-width: 120px;
+      min-height:40px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 500;
+      font-size: .9rem;
+      transition: .3s box-shadow ease-in-out;
+    }
+     .heroBtnSet .btn:hover{
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    .heroBtnSet .btn.primaryBtn{
+      border: 1px solid transparent;
+      background-color: var(--primary-color);
+      color: #fff;
+    }
+     .heroBtnSet .btn.secondaryBtn{
+      border: 2px solid var(--secondary-color);
+      color: var(--secondary-color) !important;
+      color: #fff;
+      transition: .3s ease-in-out;
+    }
+    .hero{
+      font-weight: 500;
+    }
+    .heroBtnSet .btn.secondaryBtn:hover{
+      background-color: var(--secondary-color) ;
+      color: #fff !important;
+    }
+    @media(max-width:991px){
+      .hero .hero-img {
+       margin-top: 2rem;
+      }
+      .hero h1{
+        font-size: 2rem;
+      }
+      .hero p{
+        font-size: .9rem;
+      }
+      .hero{
+        padding-bottom: 2rem;
+      }
+    }
+    /* card container */
+    .featureSec{
+      background-color: var(--secondary-color);
+      color: #fff;
+      padding: 3rem 0;
+    }
+     .featureSec .header {
+            padding: 20px;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            text-align: center;
+            line-height: 1.4;
+        }
+      
+       .featureSec .section {
+            background: #e77a4a30;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+        }
+       .featureSec .section h2 {
+            color: #fff;
+            margin-top: 1rem;
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .featureSec .section img {
+            max-width: 100%;
+            height: auto;
+        }
+        .featureSec .step {
+            font-size: 1rem;
+            color: #ff9900;
+            margin: 0 10px;
+            position: absolute;
+            top: -20px;
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            border-radius: 50%;
+            color: #000;
+            background: #fff;
+
+        }

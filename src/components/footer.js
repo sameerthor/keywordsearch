@@ -12,15 +12,44 @@ export default function Footer() {
                     <div className="footer-container">
                         {/* <!-- Left Section --> */}
                         <div className="footer-brand">
-                            <Image
-                                src={'/images/coupon-template-footer-logo.webp'}
-                                    width="160"
-                                    height="55"
-                                    alt="logo"
-                                    className="footer-logo"
-                            />
+                            <div className="footer-logo">
+                                     <svg
+                        width="240"
+                        height="40"
+                        viewBox="0 0 350 60"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <style>
+                    {`
+                        .brand { font: bold 32px sans-serif; fill: #FF5E29;}
+                        .by { font: 16px sans-serif; fill: #000; }
+                        .labsBox { font: bold 16px sans-serif; fill: #FF5E29; }
+                        .labsText { font: 16px sans-serif; fill: #000; }
+                    `}
+                    </style>
+
+                    {/* Brand Name */}
+                    <text x="0" y="40" className="brand">
+                    TrafficMatrics
+                    </text>
+
+                    {/* "by" */}
+                    <text x="220" y="40" className="by">
+                    by
+                    </text>
+
+                    {/* SR Labs boxed */}
+                    <rect x="260" y="20" width="35" height="25" rx="2" ry="2" stroke="#FF5E29" fill="none" strokeWidth="2" />
+                    <text x="268" y="38" className="labsBox">
+                    SR
+                    </text>
+                    <text x="315" y="40" className="labsText">
+                    Labs
+                    </text>
+                </svg>
+                            </div>
                             <p>
-                                    Discover trusted healthcare and wellness products at unbeatable prices. From medicines to daily essentials, shop conveniently, earn rewards, and enjoy exclusive offers. Stay healthy, save more, and experience professional care with our reliable, customer-focused healthcare platform.
+                                Unlock the full potential of your website with our comprehensive SEO Portal, designed to empower businesses and marketers with cutting-edge tools for keyword research, backlink tracking, and traffic analytics.
                             </p>
                             {/* <div className="footer-social">
                                 <a href="#"><i className="fab fa-facebook-f"></i></a>
@@ -65,7 +94,7 @@ export default function Footer() {
                         </div>
                     </div>
                     <div className="copybox">
-                        <p className="copyright text-center">© 2025 Coupon.Health. All rights reserved.</p>
+                        <p className="copyright text-center">© 2025 TrafficMatrics All rights reserved.</p>
                     </div>
                 </footer>
             </>

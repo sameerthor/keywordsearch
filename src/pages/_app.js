@@ -49,7 +49,6 @@ export default function App({ Component, pageProps }) {
         <style>{dom.css()}</style>
         <script src="/custom.js" defer></script>
       </Head>
-
       <Header />
 
       {/* Google Analytics - Only load if user consents */}

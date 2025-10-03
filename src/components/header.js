@@ -42,18 +42,46 @@ export default function Header() {
     return (
         <>
             <nav className="nav headerNav">
-            <button className="navOpenBtn" aria-label="Open Navigation">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                    <path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/>
-                </svg>
-            </button>
+                <button className="navOpenBtn" aria-label="Open Navigation">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/>
+                    </svg>
+                </button>
                 <a href="/" className="logo">
-                    <Image
-                        src={'/images/coupon-template-logo.webp'}
-                         width="160"
-                         height="55"
-                         alt="logo"
-                    />
+                    <svg
+                        width="240"
+                        height="40"
+                        viewBox="0 0 350 60"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <style>
+                    {`
+                        .brand { font: bold 32px sans-serif; fill: #FF5E29;}
+                        .by { font: 16px sans-serif; fill: #000; }
+                        .labsBox { font: bold 16px sans-serif; fill: #FF5E29; }
+                        .labsText { font: 16px sans-serif; fill: #000; }
+                    `}
+                    </style>
+
+                    {/* Brand Name */}
+                    <text x="0" y="40" className="brand">
+                    TrafficMatrics
+                    </text>
+
+                    {/* "by" */}
+                    <text x="220" y="40" className="by">
+                    by
+                    </text>
+
+                    {/* SR Labs boxed */}
+                    <rect x="260" y="20" width="35" height="25" rx="2" ry="2" stroke="#FF5E29" fill="none" strokeWidth="2" />
+                    <text x="268" y="38" className="labsBox">
+                    SR
+                    </text>
+                    <text x="315" y="40" className="labsText">
+                    Labs
+                    </text>
+                </svg>
                 </a>
                 <ul className="nav-links">
                 <button className="navCloseBtn" aria-label="Close Navigation">
@@ -77,44 +105,17 @@ export default function Header() {
                             Blog
                         </Link>
                     </li>
-                    {/* <li>
-                        <div className="dropdown dropdown-hover">
-                            <a
-                                className="dropdown-toggle"
-                                href="#"
-                                role="button"
-                                data-bs-toggle="dropdown"
-                                aria-expanded="false"
-                            >
-                                Blog
-                            </a>
-                            <ul className="dropdown-menu">
-                                <li>
-                                    <Link className="dropdown-item" href="/blog">
-                                        All Blogs
-                                    </Link>
-                                </li>
-                                {postCategories && postCategories.map((item, index) =>
-                                    <li key={index}>
-                                        <Link className="dropdown-item" href={`/blog/category/${item.slug}`}>
-                                            {item.title}
-                                        </Link>
-                                    </li>
-                                )}
-                            </ul>
-                        </div>
-                    </li> */}
+                
                     <li>
                         <Link className="link-hover" href="/category">
                             Category
                         </Link>
                     </li>
                 </ul>
-                <button id="searchIcon" className="search-icon" aria-label="Search">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-                    <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/>
-                </svg>
-    </button>
+                <div className="headerBtns">
+                    <a href="/login" className="btnLogin">Login</a>
+                    <a href="/register" className="btnRegister">Get Started</a>
+                </div>
                 <div className="search-box">
                
                 <ReactSearchBox
