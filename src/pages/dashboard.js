@@ -21,7 +21,7 @@ export default function Home({ categories, stores, blogs }) {
       <Sidebar />
       <div className="dashboardContent">
           <section className="dashboardSearch">
-              <div className="searchContainer">
+              <div className="dashboardHome">
                   <div className="badge">Dashboard</div>
                   <h1>Add your domain to<br/>start growing your traffic</h1>
                   <p>Stop Guessing. Grow your traffic today.</p>
@@ -50,7 +50,7 @@ export default function Home({ categories, stores, blogs }) {
                             />
                             </svg>
                       </div>
-                      <input type="text" placeholder="Enter your website"/>
+                      <input type="text" className="form-control" placeholder="Enter your website"/>
                       <button className="btn">Add Website</button>
                    </div>
               </div>

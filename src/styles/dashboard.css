@@ -184,11 +184,22 @@
     max-width: calc(100% - 260px);
     margin-left: 260px; 
 }
-.dashboardContent .searchBox .form-select, .dashboardContent .searchBox .form-select{
+.dashboardContent .searchBox .inputset .form-control, .dashboardContent .searchBox .inputset .form-select{
     border-radius: 4px;
     box-shadow: none;
     height: 40px;
     border: 1px solid #ccc;
+}
+.dashboardContent .searchBox .inputset:nth-of-type(1) .form-control:focus{
+border: 1px solid var(--secondary-color);
+}
+.dashboardContent .searchBox .searchCountry input[type="text"] {
+ border: none;
+ outline: none;
+}
+.dashboardContent .searchBox .searchCountry input[type="text"]:focus {
+ border: none !important;
+ outline: none;
 }
 .dashboardContent .searchBox .form-control:focus{
     box-shadow: none;
@@ -236,7 +247,15 @@ li .searchCountry .form-control{
    border: none;
    outline: none;
   max-height: 100%;
-
+  
+}
+ .inputset .form-control:focus{
+  border: 1px solid var(--secondary-color);
+  outline: none;
+}
+.dashboardContent  li .searchCountry .form-control:focus{
+   border: none;
+   outline: none;
 }
 li .searchCountry svg{
   width: 20px;
@@ -637,11 +656,31 @@ margin-bottom: 2.2rem;
     }
 
     .dashboardContent h1 {
-      font-size: 40px;
+      font-size: 30px;
       font-weight: 800;
       margin: 0 0 10px;
     }
 
+    .dashboardHome .form-wrapper .form-control{
+       font-weight: 500;
+       height: 50px;
+       box-shadow: none;
+       width:600px;
+       max-width: 100%;
+    }
+    .dashboardHome{
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+     .dashboardSearch .dashboardHome h1{
+      font-size: 40px;
+      text-align: center;
+    }
+    @media(max-width:600px){
+        .searchContainer.dashboardHome h1{
+        font-size: 24px;
+    }
+    }
    .dashboardContent p {
       font-size: 18px;
       color: #444;
@@ -657,17 +696,16 @@ margin-bottom: 2.2rem;
       position: relative;
     }
 
-   .dashboardContent input[type="text"] {
-      width: 100%;
+   .dashboardContent .searchBox input[type="text"] {
       padding: 14px 18px;
-      border: 1px solid #ddd;
-      border-radius: 8px;
+      border-radius: 0;
       outline: none;
       font-weight: 500;
       font-size: 14px;
-      height: 50px;
-      width:600px;
-
+    }
+    .dashboardContent .searchBox input[type="text"]:focus {
+     border: none;
+     outline: none;
     }
    .dashboardContent  input[type="text"]:focus{
       border: 1px solid var(--secondary-color);
@@ -840,4 +878,135 @@ margin-bottom: 2.2rem;
         padding: 0 10px;
 
       }
+    }
+    /* website modal */
+    .customeModal .modal-content {
+      border-radius: 16px;
+      padding: 20px 10px;
+      border: none;
+      font-weight: 500;
+    }
+    .customeModal .modal-header{
+      position: relative;
+    }
+    .customeModal .dismissModal{
+      position: absolute;
+   
+    top: -10px;
+    right: 10px;
+    border: none;
+    outline: none;
+    font-weight: 600;
+    font-size: 1rem;
+    background: var(--secondary-color);
+ box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    color: #fff;
+    width: 20px;
+    height: 20px;
+    display: inline-flex
+;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    }
+    .customeModal .modal-header {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .customeModal .modal-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #222;
+    }
+    .customeModal .modal-subtitle {
+      font-size: 16px;
+      color: #555;
+      margin-top: 4px;
+    }
+    .customeModal .form-control {
+      border-radius: 8px;
+      height: 50px;
+      font-size: 15px;
+      box-shadow: none;
+      font-weight: 500;
+    }
+    .customeModal .modal-dialog {
+      max-width: 620px;
+    }
+    .customeModal .lang-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-top: 15px;
+    }
+    .customeModal .lang-box img {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+      
+    }
+    .customeModal .lang-text {
+      display: flex;
+      align-items: center;
+      font-size: 15px;
+      gap: 5px;
+    }
+    .customeModal .modal-header div{
+      width: 100%;
+      text-align: center;
+    }
+     .customeModal .lang-text span {
+      color: #555;
+      font-size: 14px;
+      display: inline-block;
+      padding-right: 2rem;
+    }
+    .customeModal .lang-action {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 6px;
+      cursor: pointer;
+    }
+    .customeModal .free-trial {
+      font-size: 15px;
+      color: #f16529;
+      margin-top: 15px;
+      text-align: center;
+    }
+    .customeModal .modal-footer {
+      border-top: none;
+      justify-content: flex-end;
+    }
+    .customeModal .btn-cancel {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 8px 18px;
+      font-size: 15px;
+      margin-right: 8px;
+    }
+    .customeModal .btn-submit {
+      background: linear-gradient(90deg, #f16529, #ff7b42);
+      border: none;
+      border-radius: 8px;
+      padding: 8px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #fff;
+      background-image: linear-gradient(94.8deg, #ff5e29 50%, #ff9d00);
+    }
+    .addLang{
+      border: none;
+      outline: none;
+          font-weight:600;
+    font-size: .9rem;
+    padding: .5rem;
+    border-radius: 4px;
+    min-height: 100%;
+    background-color: var(--primary-color);
+    color: #fff;
     }
